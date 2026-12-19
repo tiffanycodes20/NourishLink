@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_locator"
+        android:icon="@drawable/ic_food_bank"
+        android:title="@string/nav_locator" />
+
+    <item
+        android:id="@+id/nav_donations"
+        android:icon="@drawable/ic_donations"
+        android:title="@string/nav_donations" />
+
+    <item
+        android:id="@+id/nav_urgent"
+        android:icon="@drawable/ic_urgent"
+        android:title="@string/nav_urgent" />
+
+    <item
+        android:id="@+id/nav_impact"
+        android:icon="@drawable/ic_impact"
+        android:title="@string/nav_impact" />
+
+</menu>

@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">NourishLink</string>
+    <string name="nav_locator">Food Banks</string>
+    <string name="nav_donations">Donations</string>
+    <string name="nav_urgent">Urgent Needs</string>
+    <string name="nav_impact">Impact</string>
+</resources>
