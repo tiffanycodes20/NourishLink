@@ -1,0 +1,24 @@
+
+<resources>
+    <style name="Theme.NourishLink" parent="Theme.Material3.DayNight.NoActionBar">
+
+        <!-- Brand colours -->
+        <item name="colorPrimary">@color/primary_green</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/accent_amber</item>
+        <item name="colorOnSecondary">@color/text_dark</item>
+
+        <!-- App backgrounds -->
+        <item name="android:windowBackground">@color/bg_light</item>
+        <item name="android:statusBarColor">@color/primary_green</item>
+        <item name="android:navigationBarColor">@color/bg_light</item>
+
+        <!-- System bar appearance -->
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">true</item>
+
+        <!-- Typography -->
+        <item name="android:fontFamily">sans</item>
+
+    </style>
+</resources>

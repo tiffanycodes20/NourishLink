@@ -1,0 +1,74 @@
+
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="10dp"
+    android:layout_marginVertical="9dp"
+    app:cardBackgroundColor="#FFFFFF"
+    app:cardCornerRadius="22dp"
+    app:cardElevation="2dp"
+    app:strokeColor="#E3E8E1"
+    app:strokeWidth="1dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:id="@+id/tvDonationTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Donation title"
+            android:textColor="#183B35"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvDonationStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="13dp"
+            android:background="@drawable/badge_background"
+            android:paddingHorizontal="14dp"
+            android:paddingVertical="8dp"
+            android:text="Pledged"
+            android:textColor="#183B35"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginTop="16dp"
+            android:background="#E3E8E1" />
+
+        <TextView
+            android:id="@+id/tvDonationDonor"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Donation details"
+            android:textColor="#64756B"
+            android:textSize="14sp"
+            android:lineSpacingExtra="5dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnAdvanceStatus"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="20dp"
+            android:text="Advance status"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            app:backgroundTint="#183B35"
+            app:cornerRadius="15dp" />
+
+    </LinearLayout>
+
+</com.google.android.material.card.MaterialCardView>
